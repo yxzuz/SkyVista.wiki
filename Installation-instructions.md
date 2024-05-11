@@ -12,7 +12,7 @@ cd SkyVista
 python -m venv env
 ```
 4. Activate virtual environment
-On MS Windows use 
+  On MS Windows use 
 ```
 .\env\Scripts\activate
 ```
