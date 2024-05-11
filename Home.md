@@ -5,3 +5,4 @@ Welcome to the SkyVista wiki!
 [Proposal](https://github.com/yxzuz/SkyVista/wiki/Project-Planner)
 
 [Project Planner](https://github.com/yxzuz/SkyVista/wiki/Project-Planner)
+[project design (uml and sequence diagram)](https://github.com/yxzuz/SkyVista/wiki/project-design-(uml-and-sequence-diagram))
