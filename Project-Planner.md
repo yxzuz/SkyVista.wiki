@@ -19,10 +19,9 @@ Week 4:
 * Wrap up development tasks.
 * Focus on bug fixing and ensuring the tool operates smoothly.
 * Create a video tutorial demonstrating how to use the tool, showcasing its features and functionalities
-| Week      | Description            |Milestone |
-| ----------- | ---------------------|----------- 
-| 1           | Finalize the UI design.       |Title  
-| Paragraph   | Start developing components, particularly menus for graphs, to allow users to explore their data.                       |Text    
-| ----------- |
 
-| Paragraph   |
+
+| Week     | Description | Markdown     |
+| :---        |    :----:   |          ---: |
+| 1      | Finalize the UI design and fix proposal      | Proposal approved   |
+| Paragraph   | Text        | And more      |
