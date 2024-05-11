@@ -9,4 +9,4 @@ Welcome to the SkyVista wiki!
 
 [video demonstration](https://youtu.be/Q0uLU5h3Bag)
 
-[UI desgn](https://docs.google.com/document/d/1VWRR7Z-bT66jxc8O2sulbbDgRAg6UiZjyVPKULZwQQw/edit)
+[UI design](https://docs.google.com/document/d/1VWRR7Z-bT66jxc8O2sulbbDgRAg6UiZjyVPKULZwQQw/edit)
